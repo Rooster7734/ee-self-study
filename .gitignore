@@ -1,0 +1,32 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# KiCad local/backups and generated outputs
+*-backups/
+*.lck
+~*.lck
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# Build/export directories
+build/
+out/
+exports/
+
+# Secrets and local environment
+.env
+*.key
+*.pem
+secrets/
