@@ -1,0 +1,6 @@
+Resume my electrical engineering curriculum from the attached EE_HANDOFF.md file.
+
+Read the restore instructions and manifest first. Treat the embedded PROGRESS.md section as the sole authority for completion state and next action. Tell me exactly where I left off and what I should work on next. State the represented Git commit and working-tree state. Do not mark anything complete unless PROGRESS.md explicitly records it as COMPLETE.
+
+The authoritative repository is:
+https://github.com/Rooster7734/ee-self-study

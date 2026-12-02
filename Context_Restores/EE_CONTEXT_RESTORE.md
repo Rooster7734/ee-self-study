@@ -1,21 +1,51 @@
 # EE Context Restore
 
-Updated: 2026-11-30
+Updated: 2026-12-01
 
-Justin is building a structured home electrical-engineering education focused on embedded systems and multilayer PCB engineering. Justin has strong IT/networking experience, beginner formal electronics knowledge, rusty college-level math, a hands-on/visual learning preference, dyslexia, 10-15+ study hours per week, and a long-term incremental budget of $5,000-$10,000.
+## Student and objective
 
-The repository is authoritative. Read, in order:
+Justin is completing a structured home electrical-engineering education focused on embedded systems and multilayer PCB engineering. Justin has strong IT/networking experience, beginner formal electronics knowledge, rusty college-level mathematics, a hands-on and visual learning preference, dyslexia, 10-15+ study hours per week, and a long-term incremental budget of approximately USD $5,000-$10,000.
 
-1. `CONTRIBUTING_AI.md`
-2. `MASTER_CONTEXT.md`
-3. `PROGRESS.md`
-4. the current section of `CURRICULUM.md`
-5. files named under `Relevant Files` in `PROGRESS.md`
+The long-term objective is independent engineering competence from requirements and calculations through simulation, schematic capture, multilayer PCB layout, fabrication, bring-up, troubleshooting, verification, and compliance-conscious product development.
 
-Current state: infrastructure setup and continuity testing. No technical competencies have yet been formally assessed. Do not skip ahead.
+## Authoritative continuity method
 
-Immediate next action: install and push the V1 package, then use a fresh Copilot conversation to verify that the repository can restore state. After the restore test, create and administer the baseline assessment before generating Week 1.
+Git/GitHub are the durable history, but public web retrieval is not trusted for current state.
 
-Core method: theory, problems, simulation, lab, assessment, design application. For experiments, require calculation/prediction before simulation and measurement. Label evidence as KNOWN, CALCULATED, SIMULATED, MEASURED, or ASSUMED.
+At the start of a fresh conversation:
 
-Safety: initial work is low-voltage, current-limited DC. Do not use the prior fireworks controller as an early build or energetic-device lab.
+1. Upload `exports/EE_HANDOFF.md`.
+2. Use the text in `RESTORE_PROMPT.txt`.
+3. Treat the embedded `PROGRESS.md` as the sole authority for completion and next action.
+
+## Current state
+
+- Infrastructure and Git workflow: COMPLETE
+- Single-file handoff acceptance test: PASSED
+- Current stage: Stage 0/1 orientation, math reboot, and circuit foundations
+- Current module: baseline electronics and mathematics assessment
+- Formal EE competencies assessed: NONE
+- Baseline assessment: NOT STARTED
+- Week 1: NOT STARTED
+
+## Immediate next action
+
+Complete `Assessments/ASSESSMENT-000-BASELINE-WORKBOOK.docx` under closed-resource conditions. The assessment is diagnostic, not pass/fail. Justin should answer honestly, preserve reasoning and uncertainty, and leave the reviewer section blank.
+
+After completion, commit and push the workbook, regenerate `exports/EE_HANDOFF.md`, and upload both the completed workbook and current handoff for review.
+
+## Core method
+
+Use:
+
+`theory -> worked examples -> independent problems -> simulation -> physical lab -> assessment -> design application`
+
+For experiments:
+
+`calculate -> predict -> simulate -> build -> measure -> explain -> document`
+
+Label evidence as `KNOWN`, `CALCULATED`, `SIMULATED`, `MEASURED`, or `ASSUMED`.
+
+## Safety
+
+Initial practical work is restricted to low-voltage, current-limited DC. The prior fireworks-controller project may later be used as a forensic design-review exercise, but it is not an early build or energetic-device lab.
