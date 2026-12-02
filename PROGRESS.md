@@ -4,11 +4,11 @@ Last updated: 2026-12-01
 
 ## Current stage
 
-**Infrastructure validation and orientation/baseline**
+**Stage 0/1: Orientation, math reboot, and circuit foundations**
 
 ## Current module
 
-**Continuity workflow acceptance test**
+**Baseline electronics and mathematics assessment**
 
 ## Authoritative status
 
@@ -17,12 +17,12 @@ Last updated: 2026-12-01
 | Long-term objective defined | COMPLETE | `MASTER_CONTEXT.md` |
 | Learning preferences, time, budget, and equipment recorded | COMPLETE | `MASTER_CONTEXT.md` |
 | Public GitHub repository created | COMPLETE | Repository exists and accepts pushes |
-| Local Git and authenticated push validated | COMPLETE | Infrastructure commit was pushed successfully |
+| Local Git and authenticated push validated | COMPLETE | Infrastructure commits pushed successfully |
 | V1 repository package committed and pushed | COMPLETE | Repository contains V1 files |
 | GitHub URL-only continuity | REJECTED | Retrieval was stale/inconsistent during controlled testing |
-| File-based fresh-conversation restore test | IN PROGRESS | First test found contradictory status records |
-| Baseline electronics/math assessment | NOT STARTED | No assessment file or reviewed results exist |
-| Week 1 lesson | NOT STARTED | No Week 1 lesson file or recorded work exists |
+| Single-file fresh-conversation restore test | COMPLETE | Test 2 restored exact state from `EE_HANDOFF.md` |
+| Baseline electronics/math assessment | NOT STARTED | `Assessments/ASSESSMENT-000-BASELINE.md` prepared |
+| Week 1 lesson | NOT STARTED | Will be generated from baseline results |
 
 ## Current competencies
 
@@ -30,39 +30,42 @@ Last updated: 2026-12-01
 
 Do not infer competency from prior informal experience, infrastructure work, watched material, or the existence of curriculum files.
 
-## Current assignment
+## Continuity method
 
-1. Replace the contradictory handoff records with this corrected `PROGRESS.md`.
-2. Install the single-file handoff generator, `Scripts/New-EEHandoff.ps1`.
-3. Commit and push both files.
-4. Generate `exports/EE_HANDOFF.md` from a clean working tree.
-5. Start a fresh Copilot conversation and upload only `EE_HANDOFF.md`.
-6. Verify that the new conversation identifies the baseline assessment as the next educational step.
-7. Record the test result below.
+- Git/GitHub are authoritative for history and long-term storage.
+- Public GitHub retrieval is not relied upon for current state.
+- `Scripts/New-EEHandoff.ps1` generates `exports/EE_HANDOFF.md` from committed repository files.
+- A fresh conversation resumes by uploading only `EE_HANDOFF.md`.
+- `PROGRESS.md` is the sole authority for completion state and next action.
 
-## File-based restore acceptance test
-
-**Status: IN PROGRESS**
+## Restore acceptance record
 
 ### Test 1
 
 - Result: FAILED
-- Reason: The prior handoff contained contradictory status fields. It simultaneously implied that the restore test, baseline assessment, and Week 1 were complete while later sections said the restore test was not tested and the baseline was still next.
-- Consequence: The fresh conversation reasonably treated the explicit completion records as authoritative and attempted to resume Week 1.
-- Corrective action: Consolidate handoff state into this non-contradictory status table and use one generated Markdown handoff file.
+- Cause: Contradictory completion records in the original `PROGRESS.md`.
+- Correction: Replaced contradictory status fields and moved to one generated Markdown handoff.
 
-### Test 2 acceptance criteria
+### Test 2
 
-A fresh conversation must report all of the following:
+- Result: PASSED
+- Date: 2026-12-01
+- Handoff commit: `3f48501faa6f23791b0e63b2a847b6202439950153a0fda9d5795f16b8eff904`
+- Working tree recorded by handoff: CLEAN
+- Verified recovery:
+  - Student identified as Justin
+  - Correct stage and module identified
+  - No formal competencies inferred
+  - Baseline assessment correctly identified as not started
+  - Week 1 correctly identified as not started
+  - Exact commit and clean working-tree state reported
+  - Correct next educational action identified
 
-- Student: Justin
-- Current stage: infrastructure validation and orientation/baseline
-- Formal EE competencies assessed: none
-- Baseline assessment: not started
-- Week 1: not started
-- Immediate educational next step after continuity validation: create and complete `Assessments/ASSESSMENT-000-BASELINE.md`
-- The exact Git commit recorded in the handoff
-- The handoff working tree state was CLEAN
+## Current assignment
+
+Complete `Assessments/ASSESSMENT-000-BASELINE.md` without external references unless a section explicitly permits them.
+
+The assessment is diagnostic, not pass/fail. Preserve original answers. After review, use the results to generate the detailed Week 1 assignment and determine which math topics can be accelerated.
 
 ## Known gaps to assess
 
@@ -75,18 +78,17 @@ A fresh conversation must report all of the following:
 - Schematic interpretation
 - Breadboard technique and safe current limiting
 
-## Next educational action
+## Next action
 
-After the file-based restore test passes, create and complete:
-
-`Assessments/ASSESSMENT-000-BASELINE.md`
-
-Then generate the detailed Week 1 assignment from the assessment results.
+1. Commit this progress update and `Assessments/ASSESSMENT-000-BASELINE.md`.
+2. Regenerate `exports/EE_HANDOFF.md` from a clean working tree.
+3. Complete the baseline assessment.
+4. Review the assessment and create the detailed Week 1 lesson.
 
 ## Relevant files
 
+- `Assessments/ASSESSMENT-000-BASELINE.md`
 - `CONTRIBUTING_AI.md`
 - `MASTER_CONTEXT.md`
 - `CURRICULUM.md`
-- `Assessments/ASSESSMENT_TEMPLATE.md`
 - `Context_Restores/EE_CONTEXT_RESTORE.md`
