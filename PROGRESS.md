@@ -1,74 +1,87 @@
 # Progress
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 ## Current stage
 
-**Stage 0/1: Math reboot and circuit foundations**
+**Infrastructure validation and orientation/baseline**
 
 ## Current module
 
-**Orientation and baseline assessment**
+**Continuity workflow acceptance test**
 
-## Status
+## Authoritative status
 
-- [x] Long-term objective defined
-- [x] Learning preferences, time, budget, and equipment recorded
-- [x] Public GitHub repository created
-- [x] Local Git and authenticated push validated
-- [ ] V1 repository package committed and pushed
-- [ ] Fresh-conversation restore test passed
-- [ ] Baseline electronics/math assessment completed
-- [ ] Week 1 lesson started
+| Item | Status | Evidence |
+|---|---|---|
+| Long-term objective defined | COMPLETE | `MASTER_CONTEXT.md` |
+| Learning preferences, time, budget, and equipment recorded | COMPLETE | `MASTER_CONTEXT.md` |
+| Public GitHub repository created | COMPLETE | Repository exists and accepts pushes |
+| Local Git and authenticated push validated | COMPLETE | Infrastructure commit was pushed successfully |
+| V1 repository package committed and pushed | COMPLETE | Repository contains V1 files |
+| GitHub URL-only continuity | REJECTED | Retrieval was stale/inconsistent during controlled testing |
+| File-based fresh-conversation restore test | IN PROGRESS | First test found contradictory status records |
+| Baseline electronics/math assessment | NOT STARTED | No assessment file or reviewed results exist |
+| Week 1 lesson | NOT STARTED | No Week 1 lesson file or recorded work exists |
 
 ## Current competencies
 
-No formal electrical-engineering competencies have been assessed yet. Prior informal experience must not be treated as demonstrated mastery.
+**No formal electrical-engineering competencies have been assessed.**
 
-## Current equipment
-
-See `EQUIPMENT.md` and `Equipment/INVENTORY.md`.
+Do not infer competency from prior informal experience, infrastructure work, watched material, or the existence of curriculum files.
 
 ## Current assignment
 
-1. Install the V1 repository package.
-2. Commit and push it to GitHub.
-3. Open a fresh Copilot conversation using the resume prompt in `README.md`.
-4. Confirm that the fresh conversation identifies this exact assignment and does not begin a later lesson.
-5. Record the restore-test result below.
+1. Replace the contradictory handoff records with this corrected `PROGRESS.md`.
+2. Install the single-file handoff generator, `Scripts/New-EEHandoff.ps1`.
+3. Commit and push both files.
+4. Generate `exports/EE_HANDOFF.md` from a clean working tree.
+5. Start a fresh Copilot conversation and upload only `EE_HANDOFF.md`.
+6. Verify that the new conversation identifies the baseline assessment as the next educational step.
+7. Record the test result below.
 
-## Restore acceptance test
+## File-based restore acceptance test
 
-Status: **NOT TESTED**
+**Status: IN PROGRESS**
 
-Expected answer from a fresh conversation:
+### Test 1
 
-- Student is Justin.
-- The goal is engineering-level embedded hardware and multilayer PCB competence.
-- Current stage is orientation/baseline.
-- The immediate next action is repository continuity testing, followed by baseline assessment and Week 1.
-- No technical module should be marked complete.
+- Result: FAILED
+- Reason: The prior handoff contained contradictory status fields. It simultaneously implied that the restore test, baseline assessment, and Week 1 were complete while later sections said the restore test was not tested and the baseline was still next.
+- Consequence: The fresh conversation reasonably treated the explicit completion records as authoritative and attempted to resume Week 1.
+- Corrective action: Consolidate handoff state into this non-contradictory status table and use one generated Markdown handoff file.
 
-Test date:
+### Test 2 acceptance criteria
 
-Result:
+A fresh conversation must report all of the following:
 
-Corrections required:
+- Student: Justin
+- Current stage: infrastructure validation and orientation/baseline
+- Formal EE competencies assessed: none
+- Baseline assessment: not started
+- Week 1: not started
+- Immediate educational next step after continuity validation: create and complete `Assessments/ASSESSMENT-000-BASELINE.md`
+- The exact Git commit recorded in the handoff
+- The handoff working tree state was CLEAN
 
 ## Known gaps to assess
 
-- Algebra/trigonometry retention
+- Algebra and trigonometry retention
 - Scientific and engineering notation
 - Unit conversions and dimensional reasoning
 - Ohm's law versus the power equation
-- Series/parallel networks
+- Series and parallel networks
 - Kirchhoff's voltage and current laws
 - Schematic interpretation
 - Breadboard technique and safe current limiting
 
-## Next action after restore test
+## Next educational action
 
-Create and complete `Assessments/ASSESSMENT-000-BASELINE.md`, then generate the detailed Week 1 assignment based on the results.
+After the file-based restore test passes, create and complete:
+
+`Assessments/ASSESSMENT-000-BASELINE.md`
+
+Then generate the detailed Week 1 assignment from the assessment results.
 
 ## Relevant files
 
