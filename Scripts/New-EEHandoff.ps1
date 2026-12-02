@@ -73,7 +73,7 @@ $builder = [System.Text.StringBuilder]::new()
 
 foreach ($relativePath in $sourceFiles) {
     $hash = (Get-FileHash -LiteralPath (Join-Path $repoRoot $relativePath) -Algorithm SHA256).Hash.ToLowerInvariant()
-    [void]$builder.AppendLine("- $relativePath: $hash")
+    [void]$builder.AppendLine("- ${relativePath}: $hash")
 }
 
 foreach ($relativePath in $sourceFiles) {
